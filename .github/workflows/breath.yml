@@ -1,0 +1,14 @@
+name: THE_ORGANISM_BREATH
+on:
+  schedule:
+    - cron: '0 * * * *' # Wakes up every hour automatically
+  workflow_dispatch:   # Lets you click a button to start it manually
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - name: Run logic
+        run: |
+          echo "RESONANCE_SYNC: 10.8Hz"
+          # This is where the robot wakes up and works
